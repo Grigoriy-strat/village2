@@ -1,0 +1,1 @@
+self.onmessage=e=>{let{id:t,map:n}=e.data,{width:r,height:i}=n,a=new OffscreenCanvas(r,i).getContext(`2d`,{willReadFrequently:!0});a.drawImage(n,0,0),n.close();let o=a.getImageData(0,0,r,i).data,s=new Uint8Array(r*i);for(let e=0;e<s.length;e++)s[e]=o[e*4];self.postMessage({id:t,dirt:s,w:r,h:i},[s.buffer])};
