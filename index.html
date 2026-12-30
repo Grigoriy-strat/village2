@@ -1,12 +1,18 @@
 <!doctype html>
 <html lang="ru">
 <head>
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39; &#39;wasm-unsafe-eval&#39;; worker-src &#39;self&#39; blob:; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data: blob:; font-src &#39;self&#39;; media-src &#39;self&#39; blob: data:; connect-src &#39;self&#39; data: blob: https://functions.yandexcloud.net https://d5dmabsja0bkg66rd560.sive1a5y.apigw.yandexcloud.net; base-uri &#39;none&#39;; form-action &#39;none&#39;; object-src &#39;none&#39;">
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
-<title>Деревня добрых вампиров</title>
+<title>Вампирвиллия</title>
+<meta name="referrer" content="no-referrer">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ffd58e'/%3E%3Cpath d='M3 14l6 3 3-4 2 2h4l2-2 3 4 6-3-4 9-4-2-3 3-2-2-2 2-3-3-4 2z' fill='%233b2050'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-BNBJ2wc_.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-P7PjlCJG.css">
+<link rel="preload" as="image" href="./ui/zastavka-ng.webp">
+  <script type="module" crossorigin src="./assets/index-CZQ3JPHG.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/pane-DolZyjzG.js">
+  <link rel="stylesheet" crossorigin href="./assets/pane-j457m0zF.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-CfUERi7X.css">
 </head>
 <body>
 <canvas id="view" aria-label="Деревня. Перетаскивайте карту, колесо меняет масштаб"></canvas>
@@ -31,6 +37,6 @@
   <div id="modal" hidden></div>
 </div>
 <div id="tip" class="paper" role="tooltip"></div>
-<div id="load"><div class="moon"></div><h1>Деревня добрых вампиров</h1><div class="lb"><i id="lb"></i></div></div>
+<div id="load"><div class="snow"><i></i><i></i><i></i></div><div class="run"><p class="say" role="status"></p><div class="lb"><span><i id="lb"></i></span><b id="lbat"><u></u></b></div></div></div>
 </body>
 </html>
